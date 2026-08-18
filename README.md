@@ -31,6 +31,8 @@ bank-deposit-ML-model/
 ├── requirements.txt           # Environment dependencies
 └── README.md                  # Project documentation
 
+```
+
 ## ⚙️ Model & Workflow Pipeline
 
 1. **Exploratory Data Analysis (EDA):**
@@ -45,7 +47,7 @@ bank-deposit-ML-model/
 
 
 
----
+
 
 ## 🚀 Quickstart Guide
 
