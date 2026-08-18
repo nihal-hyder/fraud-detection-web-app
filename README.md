@@ -54,7 +54,7 @@ bank-deposit-ML-model/
 ### 1. Clone the Repository
 
 ```bash
-git clone [https://github.com/nihal-hyder/bank-deposit-ML-model.git](https://github.com/nihal-hyder/bank-deposit-ML-model.git)
+git clone https://github.com/nihal-hyder/bank-deposit-ML-model.git
 cd bank-deposit-ML-model
 
 ```
