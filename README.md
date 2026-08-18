@@ -1,4 +1,3 @@
-```markdown
 # 🏦 Bank Deposit Subscription Predictor
 
 An end-to-end Machine Learning solution designed to predict whether a banking customer will subscribe to a term deposit based on demographic, financial, and marketing campaign parameters.
@@ -31,10 +30,6 @@ bank-deposit-ML-model/
 ├── app.py                     # Web application entry point
 ├── requirements.txt           # Environment dependencies
 └── README.md                  # Project documentation
-
-```
-
----
 
 ## ⚙️ Model & Workflow Pipeline
 
