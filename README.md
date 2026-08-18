@@ -83,13 +83,3 @@ python app.py
 *Navigating to `http://localhost:5000` (or `http://localhost:8501` for Streamlit) opens the UI.*
 
 ---
-
-## 📊 Live Demo & Video Walkthrough
-
-Watch a video walkthrough demonstrating real-time predictions and user interface interactions:
-
-*(Note: If uploading directly on GitHub, drag and drop your `.mp4` screen recording into the editor view of this `README.md` to embed a inline video player).*
-
-```
-
-```
