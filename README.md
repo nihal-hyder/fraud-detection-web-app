@@ -10,7 +10,7 @@ Term deposit marketing campaigns often suffer from low conversion rates due to b
 ---
 
 ## 🛠️ Tech Stack & Dependencies
-* **Core Language:** Python 3.x
+* **Core Language:** Python 3.10.0
 * **Machine Learning:** `scikit-learn` (Support Vector Machine Classifier)
 * **Data Manipulation & Analysis:** `pandas`, `numpy`
 * **Web Framework:** `Flask` / `Streamlit` *(update based on implementation)*
